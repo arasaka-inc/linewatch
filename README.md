@@ -45,6 +45,10 @@ The hackathon version read messages with NVIDIA's Nemotron models. This one uses
 - [@maxsandahl](https://github.com/maxsandahl)
 - [@alexwernerrr](https://github.com/alexwernerrr)
 
+## License
+
+The code is under the [MIT License](LICENSE). The map data and the font keep their own:
+
 Land outline: [Natural Earth](https://www.naturalearthdata.com), public domain.
 Roads: simplified from [OpenStreetMap](https://www.openstreetmap.org/copyright), © OpenStreetMap contributors, ODbL. Sea lanes: simplified from Eurostat's network ([searoute](https://github.com/eurostat/searoute)); some are drawn by hand.
 Font: Familjen Grotesk, [Open Font License](assets/familjen-grotesk-OFL.txt).
