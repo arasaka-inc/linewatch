@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Linewatch</title>
+  <meta name="description" content="When a part is late, Linewatch finds another way to keep the car plant running.">
+  <meta name="theme-color" content="#0b0d10">
+  <link rel="icon" href="assets/icon.svg">
+  <link rel="preload" href="assets/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="src/page/style.css">
+  <script type="module" src="src/page/app.js"></script>
+</head>
+<body data-view="home">
+  <canvas id="globe" aria-hidden="true"></canvas>
+
+  <header>
+    <button id="home" aria-label="Linewatch, to the start"><img src="assets/logo.svg" alt="" width="149" height="25"></button>
+    <nav><button id="how" class="later">How it works</button><button id="write" class="later">Write your own</button><a href="https://github.com/arasaka-inc/linewatch">Code</a></nav>
+  </header>
+
+  <main>
+    <section class="home">
+      <p class="note">Winner of the GTW x Chalmers hackathon 2026</p>
+      <h1>One late part can stop a car plant.</h1>
+      <p>Linewatch reads the bad news, works out when the plant stops, and finds another way to get the parts there.</p>
+      <div class="buttons"><button id="play" class="main">Play a case</button><button id="write-home" class="later">Write your own</button></div>
+    </section>
+
+    <section class="story" id="story">
+      <h1 id="title" aria-live="polite" tabindex="-1"></h1>
+      <div id="body"></div>
+      <div class="controls">
+        <div id="bars"></div>
+        <div class="buttons">
+          <button id="back">Back</button><button id="pause">Pause</button><button id="next">Next</button>
+          <button id="how-end" class="main">See how it works</button><button id="another">Another case</button><button id="write-end">Write your own</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="how">
+      <div>
+        <h1>How it works.</h1>
+        <p id="lit">The orange path is the one your last case took.</p>
+      </div>
+      <div id="chart"></div>
+      <div class="buttons"><button id="how-back">Back</button><button id="another-how" class="main">Another case</button><button id="write-how">Write your own</button></div>
+    </section>
+
+    <section class="write">
+      <h1>Write your own.</h1>
+      <form id="form">
+        <p>Pick what goes wrong.</p>
+        <div id="mail"></div>
+        <div class="buttons"><button class="main">Send</button><button type="button" id="write-back">Back</button></div>
+      </form>
+    </section>
+  </main>
+
+  <footer><span>The plant, the companies and the prices are made up. Roads: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></span></footer>
+  <noscript>Linewatch needs JavaScript.</noscript>
+</body>
+</html>
